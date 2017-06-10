@@ -4,6 +4,9 @@
 
 # Examples
 
-```
-TriggerClientEvent("ft:ClSetPlayerData", source, { data = "toto" })
-```
+Client:
+
+TriggerEvent("ft:ClSetPlayerData", { data = "data" })
+Server:
+
+TriggerClientEvent("ft:ClSetPlayerData", source, "data")
