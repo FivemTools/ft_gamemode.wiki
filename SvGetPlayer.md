@@ -1,16 +1,16 @@
 # Arguments
 
-* source: PlayerId
-* callback : Function 
+* Source: PlayerId
+* Callback : Function 
 
 # Result
 
-* players: Player data
+* Players: Player data
 
 # Examples
 
+Server
 ```
-#!lua
 TriggerEvent("gl:SvGetPlayer", 1, function (player)
 
 end)
