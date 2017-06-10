@@ -5,5 +5,5 @@
 # Examples
 
 ```
-exports.gtalife:SetPlayerData({ role = 3 })
+exports.ft_gamemode:SetPlayerData({ role = 3 })
 ```
