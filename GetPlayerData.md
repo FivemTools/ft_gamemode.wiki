@@ -9,10 +9,9 @@
 # Examples
 
 ```
-#!lua
-exports.gtalife:GetPlayerData()
+exports.ft_gamemode:GetPlayerData()
 ```
+
 ```
-#!lua
-exports.gtalife:GetPlayerData("data")
+exports.ft_gamemode:GetPlayerData("data")
 ```
