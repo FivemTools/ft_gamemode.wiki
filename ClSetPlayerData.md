@@ -6,10 +6,10 @@
 
 Client:
 ```
-TriggerEvent("ft_debugBase:ClSetPlayerData", { data = "data" })
+TriggerEvent("ft_gamemode:ClSetPlayerData", { data = "data" })
 ```
 
 Server:
 ```
-TriggerClientEvent("ft_debugBase:ClSetPlayerData", source, "data")
+TriggerClientEvent("ft_gamemode:ClSetPlayerData", source, "data")
 ```
