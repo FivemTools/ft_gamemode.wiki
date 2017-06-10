@@ -1,17 +1,17 @@
 # Arguments
 
 * Source: PlayerId
-* Array: Array name in Player data
+* Name: String
 * Callback : Function 
 
 # Result
 
-* Players: Player array data
+* Players: Player data
 
 # Examples
 
 ```
-TriggerEvent("ft:SvGetPlayerData", 1, "data", function (player)
+TriggerEvent("ft:SvGetPlayerData", 1, "steamId", function (player)
 
 end)
 ```
