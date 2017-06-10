@@ -1,3 +1,4 @@
 ## Events
 
-* [SvAddCommand](SvAddCommand)
+* [SvAddSimpleCommand](SvAddSimpleCommand)
+* [SvAddAdvancedCommand](SvAddAdvancedCommand)
