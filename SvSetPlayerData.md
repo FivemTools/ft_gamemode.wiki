@@ -6,6 +6,7 @@
 # Examples
 
 Server:
+```
 TriggerEvent("ft:SvSetPlayerData", 1, { role = 3 })
 ```
 
