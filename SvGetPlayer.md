@@ -9,9 +9,9 @@
 
 # Examples
 
-Server
+Server:
 ```
-TriggerEvent("gl:SvGetPlayer", 1, function (player)
+TriggerEvent("ft:SvGetPlayer", 1, function (player)
 
 end)
 ```
