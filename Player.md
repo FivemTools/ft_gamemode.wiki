@@ -2,7 +2,6 @@
 
 ### Client
 * [ClSetPlayerData](ClSetPlayerData)
-* [ClLoadPlayerSkin](ClLoadPlayerSkin)
 
 ### Server
 * [SvGetPlayers](SvGetPlayers)
