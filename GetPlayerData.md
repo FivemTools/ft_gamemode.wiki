@@ -1,10 +1,10 @@
 # Arguments
 
-* array: Array name in Player data (optional)
+* Name: String (optional)
 
 # Result
 
-* players: All player data
+* Players: All player data
 
 # Examples
 
