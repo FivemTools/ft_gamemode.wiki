@@ -17,5 +17,3 @@
 
 * [GetPlayerData](GetPlayerData)
 * [SetPlayerData](SetPlayerData)
-* [LoadPlayerSkin](LoadPlayerSkin)
-* [LoadPlayerModel](LoadPlayerModel)
