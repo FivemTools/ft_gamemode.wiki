@@ -10,7 +10,7 @@
 
 Server:
 ```
-TriggerEvent("gl:SvGetPlayers", function (players)
+TriggerEvent("ft:SvGetPlayers", function (players)
 
 end)
 ```
