@@ -1,1 +1,6 @@
-Welcome to the ft_gamemode wiki!
+# Function List
+
+* [Player](Player)
+* [Command](Command)
+* [Ui](Ui)
+* [Menu](Menu)
