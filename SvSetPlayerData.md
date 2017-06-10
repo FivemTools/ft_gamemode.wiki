@@ -12,6 +12,6 @@ TriggerEvent("ft:SvSetPlayerData", 1, { role = 3 })
 
 Client:
 ```
-local source = exports.gtalife:GetPlayerData("source")
+local source = exports.ft_gamemode:GetPlayerData("source")
 TriggerServerEvent("ft:SvSetPlayerData", source, { role = 3 })
 ```
