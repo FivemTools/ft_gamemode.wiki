@@ -1,14 +1,9 @@
 # Arguments
 
-* array: Array name in Player data
-* name: Name in Array
-* value: Data
-
-# Result
+* array: Array
 
 # Examples
 
 ```
-#!lua
-TriggerClientEvent("gl:SvGetPlayers", "data", "npName", "Toto")
+TriggerClientEvent("ft:ClSetPlayerData", source, { data = "toto" })
 ```
