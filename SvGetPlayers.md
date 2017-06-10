@@ -8,8 +8,8 @@
 
 # Examples
 
+Server:
 ```
-#!lua
 TriggerEvent("gl:SvGetPlayers", function (players)
 
 end)
