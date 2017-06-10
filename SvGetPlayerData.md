@@ -1,18 +1,17 @@
 # Arguments
 
-* source: PlayerId
-* array: Array name in Player data
-* callback : Function 
+* Source: PlayerId
+* Array: Array name in Player data
+* Callback : Function 
 
 # Result
 
-* players: Player array data
+* Players: Player array data
 
 # Examples
 
 ```
-#!lua
-TriggerEvent("gl:SvGetPlayerData", 1, "data", function (player)
+TriggerEvent("ft:SvGetPlayerData", 1, "data", function (player)
 
 end)
 ```
