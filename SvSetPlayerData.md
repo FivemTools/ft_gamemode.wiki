@@ -1,21 +1,16 @@
 # Arguments
 
-* source: PlayerId
-* array: Array name in Player data
-* data: Array
-
-# Result
+* Source: PlayerId
+* Data: Array
 
 # Examples
 
-Server/Server
+Server:
+TriggerEvent("ft:SvSetPlayerData", 1, { role = 3 })
 ```
-#!lua
-TriggerEvent("gl:SvSetPlayerData", 1, "data", { rpName = "Name" })
+
+Client:
 ```
-Client/Server
-```
-#!lua
 local source = exports.gtalife:GetPlayerData("source")
-TriggerServerEvent("gl:SvSetPlayerData", source, "data", { rpName = "Name" })
+TriggerServerEvent("ft:SvSetPlayerData", source, { role = 3 })
 ```
