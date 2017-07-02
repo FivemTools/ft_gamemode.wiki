@@ -10,7 +10,7 @@
 
 Server:
 ```
-TriggerEvent("ft:SvGetPlayers", function (players)
+TriggerEvent("ft_gamemode:SvGetPlayers", function (players)
 
 end)
 ```
