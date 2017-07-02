@@ -7,11 +7,11 @@
 
 Server:
 ```
-TriggerEvent("ft:SvSetPlayerData", 1, { role = 3 })
+TriggerEvent("ft_gamemode:SvSetPlayerData", 1, { role = 3 })
 ```
 
 Client:
 ```
 local source = exports.ft_gamemode:GetPlayerData("source")
-TriggerServerEvent("ft:SvSetPlayerData", source, { role = 3 })
+TriggerServerEvent("ft_gamemode:SvSetPlayerData", source, { role = 3 })
 ```
