@@ -11,7 +11,7 @@
 # Examples
 
 ```
-TriggerEvent("ft:SvGetPlayerData", 1, "steamId", function (player)
+TriggerEvent("ft_gamemode:SvGetPlayerData", 1, "steamId", function (player)
 
 end)
 ```
