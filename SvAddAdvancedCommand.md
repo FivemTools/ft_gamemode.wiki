@@ -7,7 +7,7 @@
 # Examples
 
 ```
-TriggerEvent("ft:SvAddSimpleCommand", "admin", function ()
+TriggerEvent("ft_gamemode:SvAddSimpleCommand", "admin", function ()
 
 end, function ()
 
