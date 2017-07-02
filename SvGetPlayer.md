@@ -11,7 +11,7 @@
 
 Server:
 ```
-TriggerEvent("ft:SvGetPlayer", 1, function (player)
+TriggerEvent("ft_gamemode:SvGetPlayer", 1, function (player)
 
 end)
 ```
